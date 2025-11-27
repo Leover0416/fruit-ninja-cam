@@ -1,0 +1,7 @@
+{
+  "name": "Motion Fruit Ninja",
+  "description": "A webcam-controlled arcade game where you slice fruits by waving your hands. Features real-time motion detection and particle physics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
